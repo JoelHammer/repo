@@ -1,0 +1,23 @@
+{
+  "name": "conquest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx http-server",
+    "dev": "npx live-server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlazeFront/Conquest.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BlazeFront/Conquest/issues"
+  },
+  "homepage": "https://github.com/BlazeFront/Conquest#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
